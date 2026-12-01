@@ -1,50 +1,47 @@
-# Stock Chart - Мобильное приложение для отслеживания цен
+# Stock Chart: a mobile price tracker
 
-Мобильное веб-приложение для отображения графиков цен криптовалют с интерактивными элементами и имитацией подключения кошелька.
+**Live demo:** https://stock-chartnekrasov.vercel.app
 
-## Технологии
+A mobile-first web app that shows cryptocurrency price charts, with interactive elements and a simulated wallet connection. Built as a learning project.
 
-- **React 19** - UI библиотека
-- **TypeScript** - типизированный JavaScript
-- **Vite** - сборщик и dev-сервер
-- **Recharts** - библиотека для построения графиков
-- **CSS3** - стилизация с поддержкой темной темы
+## Stack
 
-## Установка и запуск
+- **React 19**: UI library
+- **TypeScript**: typed JavaScript
+- **Vite**: bundler and dev server
+- **Recharts**: charting library
+- **CSS3**: styling with a dark theme
 
-### Требования
-- Node.js 18+ 
-- npm или yarn
+## Getting started
 
-### Установка зависимостей
+### Requirements
+- Node.js 18+
+- npm or yarn
+
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-### Запуск dev-сервера
+### Start the dev server
 
 ```bash
 npm run dev
 ```
 
-Приложение будет доступно по адресу `http://localhost:5173`
+The app runs at `http://localhost:5173`.
 
-### Сборка для production
+### Production build
 
 ```bash
 npm run build
 ```
 
-Собранные файлы будут в папке `dist/`
+The build goes to `dist/`.
 
-### Превью production сборки
+### Preview the production build
 
 ```bash
 npm run preview
 ```
-создан в образовательных целях.
-
-## Разработка
-
-Проект использует современный стек технологий для создания быстрого и отзывчивого пользовательского интерфейса с фокусом на мобильные устройства.
